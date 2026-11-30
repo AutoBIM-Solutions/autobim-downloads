@@ -5,13 +5,15 @@ Drenagem 3D (`DrenagemQTD`) para Civil 3D 2023–2027. O instalador copia o bund
 | Campo | Valor |
 |---|---|
 | Repositório | https://github.com/AutoBIM-Solutions/AutoBIM-DRE_3D |
-| Versão de registro | 1.20.0 (`PackageContents.xml` AppVersion) |
-| Arquivo | `AutoBIM-DRE_3D_Instalador_1.20.0.exe` |
-| Tag da release | `DRE_3D-v1.20.0` |
-| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.20.0 |
-| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@b614e9b (branch `main`) |
+| Versão de registro | 1.20.1 (`PackageContents.xml` AppVersion) |
+| Arquivo | `AutoBIM-DRE_3D_Instalador_1.20.1.exe` |
+| Tag da release | `DRE_3D-v1.20.1` |
+| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.20.1 |
+| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@a4d53d3 (branch `main`) |
 
 O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\DrenagemQTD.bundle`, com as DLLs para 2023–2024 (R24), 2025–2026 (R25) e 2027 (R26).
+
+1.20.1: marca de propriedade embutida nos binários (código proprietário de AutoBIM / Raiffe de Araujo Dias; prova e aviso contra cópia, engenharia reversa e uso em IA).
 
 1.20.0: revisão de segurança — versão à vista na Ajuda e tutorial, DLLs ofuscadas e sem rastros da máquina de origem, licença conferida pela assinatura do servidor.
 
@@ -19,6 +21,6 @@ O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\Dr
 
 URL para a plataforma (`installer_url`):
 
-`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.20.0/AutoBIM-DRE_3D_Instalador_1.20.0.exe`
+`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.20.1/AutoBIM-DRE_3D_Instalador_1.20.1.exe`
 
 O `.exe` fica na release, não nesta pasta. A constituição do produto obriga a IA a publicar esta release no commit que muda o `AppVersion`.
