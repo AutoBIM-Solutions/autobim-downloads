@@ -5,13 +5,15 @@ Drenagem 3D (`DrenagemQTD`) para Civil 3D 2023–2027. O instalador copia o bund
 | Campo | Valor |
 |---|---|
 | Repositório | https://github.com/AutoBIM-Solutions/AutoBIM-DRE_3D |
-| Versão de registro | 1.21.0 (`PackageContents.xml` AppVersion) |
-| Arquivo | `AutoBIM-DRE_3D_Instalador_1.21.0.exe` |
-| Tag da release | `DRE_3D-v1.21.0` |
-| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.21.0 |
-| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@45a31c7 (branch `main`) |
+| Versão de registro | 1.22.0 (`PackageContents.xml` AppVersion) |
+| Arquivo | `AutoBIM-DRE_3D_Instalador_1.22.0.exe` |
+| Tag da release | `DRE_3D-v1.22.0` |
+| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.22.0 |
+| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@1826128 (branch `main`) |
 
 O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\DrenagemQTD.bundle`, com as DLLs para 2023–2024 (R24), 2025–2026 (R25) e 2027 (R26).
+
+1.22.0: perfis dos bueiros podem unir tubos interligados num só alinhamento; rótulos em caixa de frase; janelas escalam melhor em telas de alto DPI.
 
 1.21.0: reforma de interface — modo claro/escuro que acompanha o AutoCAD, tema único, botões com ação destrutiva destacada e aviso na hora em campo inválido.
 
@@ -23,6 +25,6 @@ O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\Dr
 
 URL para a plataforma (`installer_url`):
 
-`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.21.0/AutoBIM-DRE_3D_Instalador_1.21.0.exe`
+`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.22.0/AutoBIM-DRE_3D_Instalador_1.22.0.exe`
 
 O `.exe` fica na release, não nesta pasta. A constituição do produto obriga a IA a publicar esta release no commit que muda o `AppVersion`.
