@@ -5,13 +5,15 @@ Drenagem 3D (`DrenagemQTD`) para Civil 3D 2023–2027. O instalador copia o bund
 | Campo | Valor |
 |---|---|
 | Repositório | https://github.com/AutoBIM-Solutions/AutoBIM-DRE_3D |
-| Versão de registro | 1.22.1 (`PackageContents.xml` AppVersion) |
-| Arquivo | `AutoBIM-DRE_3D_Instalador_1.22.1.exe` |
-| Tag da release | `DRE_3D-v1.22.1` |
-| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.22.1 |
-| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@09089b9 (branch `main`) |
+| Versão de registro | 1.22.2 (`PackageContents.xml` AppVersion) |
+| Arquivo | `AutoBIM-DRE_3D_Instalador_1.22.2.exe` |
+| Tag da release | `DRE_3D-v1.22.2` |
+| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.22.2 |
+| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@5464b7b (branch `main`) |
 
 O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\DrenagemQTD.bundle`, com as DLLs para 2023–2024 (R24), 2025–2026 (R25) e 2027 (R26).
+
+1.22.2: avisa quando há uma versão mais nova (na Ajuda e tutorial), MODELAR só após as 3 etapas, e seções com visual mais clean.
 
 1.22.1: corrige os bueiros interligados (perfil e peças da cadeia voltam), o botão Criar perfis só libera após as 3 partes, e a grade das vistas segue o tamanho do alinhamento + espaçamento.
 
@@ -27,6 +29,6 @@ O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\Dr
 
 URL para a plataforma (`installer_url`):
 
-`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.22.1/AutoBIM-DRE_3D_Instalador_1.22.1.exe`
+`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.22.2/AutoBIM-DRE_3D_Instalador_1.22.2.exe`
 
 O `.exe` fica na release, não nesta pasta. A constituição do produto obriga a IA a publicar esta release no commit que muda o `AppVersion`.
