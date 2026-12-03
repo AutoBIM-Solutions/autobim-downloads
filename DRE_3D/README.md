@@ -9,7 +9,7 @@ Drenagem 3D (`DrenagemQTD`) para Civil 3D 2023–2027. O instalador copia o bund
 | Arquivo | `AutoBIM-DRE_3D_Instalador_1.23.0.exe` |
 | Tag da release | `DRE_3D-v1.23.0` |
 | Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.23.0 |
-| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@5464b7b (branch `main`) |
+| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@107e269 (branch `main`) |
 
 O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\DrenagemQTD.bundle`, com as DLLs para 2023–2024 (R24), 2025–2026 (R25) e 2027 (R26).
 
