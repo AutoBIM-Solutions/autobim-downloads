@@ -5,13 +5,15 @@ Drenagem 3D (`DrenagemQTD`) para Civil 3D 2023–2027. O instalador copia o bund
 | Campo | Valor |
 |---|---|
 | Repositório | https://github.com/AutoBIM-Solutions/AutoBIM-DRE_3D |
-| Versão de registro | 1.24.1 (`PackageContents.xml` AppVersion) |
-| Arquivo | `AutoBIM-DRE_3D_Instalador_1.24.1.exe` |
-| Tag da release | `DRE_3D-v1.24.1` |
-| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.24.1 |
-| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@3cf1e76 (branch `main`) |
+| Versão de registro | 1.25.0 (`PackageContents.xml` AppVersion) |
+| Arquivo | `AutoBIM-DRE_3D_Instalador_1.25.0.exe` |
+| Tag da release | `DRE_3D-v1.25.0` |
+| Release | https://github.com/AutoBIM-Solutions/autobim-downloads/releases/tag/DRE_3D-v1.25.0 |
+| Commit de origem | AutoBIM-Solutions/AutoBIM-DRE_3D@8e6cef0 (branch `main`) |
 
 O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\DrenagemQTD.bundle`, com as DLLs para 2023–2024 (R24), 2025–2026 (R25) e 2027 (R26).
+
+1.25.0: o Regularizar encaixes decide sozinho (quem recebe pelo tipo e pelo sentido da água lido nas cotas, transição ou entrada conforme a queda, nós com 3 ou mais dispositivos pelo encaixe por área) e os botões aproveitam os objetos já selecionados no desenho, cada um no campo do seu tipo.
 
 1.24.1: transição em loft feature a feature entre seções diferentes ponta a ponta (borda com borda, parede com parede, fundo com fundo), agora o padrão, cortando as pontas quando falta espaço; a entrada fica de reserva.
 
@@ -29,6 +31,6 @@ O que o instalador coloca no Civil 3D: `%APPDATA%\Autodesk\ApplicationPlugins\Dr
 
 URL para a plataforma (`installer_url`):
 
-`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.24.1/AutoBIM-DRE_3D_Instalador_1.24.1.exe`
+`https://github.com/AutoBIM-Solutions/autobim-downloads/releases/download/DRE_3D-v1.25.0/AutoBIM-DRE_3D_Instalador_1.25.0.exe`
 
 O `.exe` fica na release, não nesta pasta. A constituição do produto obriga a IA a publicar esta release no commit que muda o `AppVersion`.
